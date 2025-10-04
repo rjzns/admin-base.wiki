@@ -11,20 +11,20 @@
 
 ## Навигация
 ### Основные разделы
-* [Обзор проекта](url)
-* [Ответственные и роли](url)
-* [Процессы](url)
-* [Архитектура системы](url)
-* [API и интеграция](url)
-* [Руководство пользователя](url)
-* [Поддержка и обслуживание](url)
+* [Обзор проекта](https://github.com/rjzns/admin-base/wiki/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
+* [Ответственные и роли](https://github.com/rjzns/admin-base/wiki/%D0%9E%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%B8-%D1%80%D0%BE%D0%BB%D0%B8)
+* [Процессы](https://github.com/rjzns/admin-base/wiki/%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D1%8B)
+* [Архитектура системы](https://github.com/rjzns/admin-base/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
+* [API и интеграция](https://github.com/rjzns/admin-base/wiki/API-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F)
+* [Руководство пользователя](https://github.com/rjzns/admin-base/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F)
+* [Поддержка и обслуживание](https://github.com/rjzns/admin-base/wiki/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-%D0%B8-%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 ### Requirements Phase
-* [Business Requirements Document (BRD)](url)
-* [Software Requirements Specification (SRS)](url)
-* [Feasibility Study / Feasibility Report](url)
+* [Business Requirements Document (BRD)](https://github.com/rjzns/admin-base/wiki/Business-Requirements-Document-(BRD))
+* [Software Requirements Specification (SRS)](https://github.com/rjzns/admin-base/wiki/Software-Requirements-Specification-(SRS))
+* [Feasibility Study / Feasibility Report](https://github.com/rjzns/admin-base/wiki/Feasibility-Study)
 
 ### Design Phase
-* [High-Level Design (HLD)](url)
+* [High-Level Design (HLD)](https://github.com/rjzns/admin-base/wiki/High%E2%80%90Level-Design-(HLD))
 * [Low-Level Design (LLD)](url)
 * [System Architecture Document](url)
 * [Interface Specifications (API spec)](url)
