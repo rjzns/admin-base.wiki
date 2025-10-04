@@ -1,7 +1,7 @@
 ## Содержание
-* [Active Directory](https://github.com/rjzns/admin-base/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B#%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD%D1%8B)
-* [HR-системы](https://github.com/rjzns/admin-base/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B#%D0%B8%D0%BD%D1%84%D1%80%D0%B0%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0)
-* [1С](https://github.com/rjzns/admin-base/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B#%D1%81%D1%85%D0%B5%D0%BC%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
+* [Active Directory](https://github.com/rjzns/admin-base/wiki/API-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F#active-directory)
+* [HR-системы](https://github.com/rjzns/admin-base/wiki/API-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F#hr-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
+* [1С](https://github.com/rjzns/admin-base/wiki/API-%D0%B8-%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F#1%D1%81)
 
 ## Active Directory
 **Active Directory (AD)** — это система управления пользователями, компьютерами и сетевыми ресурсами, разработанная Microsoft для Windows Server. Она предоставляет централизованное хранилище данных (службу каталогов) для аутентификации и авторизации пользователей, управления доступом к ресурсам, таким как файлы и принтеры, а также для применения групповых политик безопасности в организации.
