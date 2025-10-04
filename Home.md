@@ -25,7 +25,7 @@
 
 ### Design Phase
 * [High-Level Design (HLD)](https://github.com/rjzns/admin-base/wiki/High%E2%80%90Level-Design-(HLD))
-* [Low-Level Design (LLD)](url)
+* [Low-Level Design (LLD)]()
 * [System Architecture Document](url)
 * [Interface Specifications (API spec)](url)
 * [Data Model / Database Design](url)
