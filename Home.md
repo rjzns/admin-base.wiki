@@ -10,6 +10,7 @@
 Компания была основана в 2012 году и за 10 лет развилась в крупного логистического оператора с широкой агентской сетью. В структуру ГК «КАСТОР» входят подразделения транспортной логистики, строительства, генерации, добычи и управляющая компания "КАСТОР Менеджмент", к которой относится ИТ-служба.
 
 ## Навигация
+### Основные разделы
 * [Обзор проекта](url)
 * [Ответственные и роли](url)
 * [Процессы](url)
@@ -17,7 +18,17 @@
 * [API и интеграция](url)
 * [Руководство пользователя](url)
 * [Поддержка и обслуживание](url)
+### Requirements Phase
+* [Business Requirements Document (BRD)](url)
+* [Software Requirements Specification (SRS)](url)
+* [Feasibility Study / Feasibility Report](url)
 
+### Design Phase
+* [High-Level Design (HLD)](url)
+* [Low-Level Design (LLD)](url)
+* [System Architecture Document](url)
+* [Interface Specifications (API spec)](url)
+* [Data Model / Database Design](url)
 ***
 
 * Статус: Планирование
