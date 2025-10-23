@@ -95,13 +95,6 @@
 - `PeriodicFullSync()` — регулярная сверка сотрудников.  
 - `MapHRToUser()` — сопоставление полей HR и пользователя.
 
-**Пример события:**
-```json
-{
-  "eventType": "terminate",
-  "employeeId": "HR123",
-  "timestamp": "2025-10-10T12:00:00Z"
-}
 
 ### 5. AuditLog
 
