@@ -27,7 +27,7 @@
 * [High-Level Design (HLD)](https://github.com/rjzns/admin-base/wiki/High%E2%80%90Level-Design-(HLD))
 * [Low-Level Design (LLD)](https://github.com/rjzns/admin-base/wiki/Low%E2%80%90Level-Design)
 * [System Architecture Document](https://github.com/rjzns/admin-base/wiki/System-Architecture-Document)
-* [Interface Specifications (API spec)]()
+* [Interface Specifications (API spec)](https://github.com/rjzns/admin-base/wiki/Interface-Specifications-(API-Spec))
 * [Data Model / Database Design]()
 ***
 
